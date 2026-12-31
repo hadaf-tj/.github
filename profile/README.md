@@ -75,7 +75,7 @@ Hadaf is spearheaded by independent software engineers and relies entirely on op
 
 ## Contact & Community
 
-* **Project Lead / CTO:** Siyovush Hamidov ([Telegram](https://t.me/siyovush_hamidov) | [LinkedIn](https://www.linkedin.com/in/siyovush-hamidov/))
+* **Co-Founder:** Siyovush Hamidov ([Telegram](https://t.me/siyovush_hamidov) | [LinkedIn](https://www.linkedin.com/in/siyovush-hamidov/))
 * **Organization LinkedIn:** [Hadaf Foundation](https://www.linkedin.com/company/hadaftajikistan)
 * **Instagram:** [@hadaf.tajikistan](https://www.instagram.com/hadaf_tajikistan/)
 * **Community Channel:** [Hadaf Telegram](https://t.me/hadaf_tajikistan)
